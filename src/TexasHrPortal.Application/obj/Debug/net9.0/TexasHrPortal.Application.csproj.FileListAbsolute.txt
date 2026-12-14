@@ -1,0 +1,17 @@
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\bin\Debug\net9.0\TexasHrPortal.Application.deps.json
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\bin\Debug\net9.0\TexasHrPortal.Application.dll
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\bin\Debug\net9.0\TexasHrPortal.Application.pdb
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\bin\Debug\net9.0\TexasHrPortal.Contracts.dll
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\bin\Debug\net9.0\TexasHrPortal.Domain.dll
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\bin\Debug\net9.0\TexasHrPortal.Contracts.pdb
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\bin\Debug\net9.0\TexasHrPortal.Domain.pdb
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\obj\Debug\net9.0\TexasHrPortal.Application.csproj.AssemblyReference.cache
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\obj\Debug\net9.0\TexasHrPortal.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\obj\Debug\net9.0\TexasHrPortal.Application.AssemblyInfoInputs.cache
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\obj\Debug\net9.0\TexasHrPortal.Application.AssemblyInfo.cs
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\obj\Debug\net9.0\TexasHrPortal.Application.csproj.CoreCompileInputs.cache
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\obj\Debug\net9.0\TexasHrP.AC62A55C.Up2Date
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\obj\Debug\net9.0\TexasHrPortal.Application.dll
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\obj\Debug\net9.0\refint\TexasHrPortal.Application.dll
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\obj\Debug\net9.0\TexasHrPortal.Application.pdb
+D:\freelanceprojects\TexasPortalsDotNet\texas_hr_portal_backend\src\TexasHrPortal.Application\obj\Debug\net9.0\ref\TexasHrPortal.Application.dll
