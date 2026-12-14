@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Threading;
 using System.Threading.Tasks;
+using Microsoft.Extensions.Configuration;
 using TexasHrPortal.Application.Interfaces;
 
 namespace TexasHrPortal.Infrastructure.Services;
@@ -18,9 +19,12 @@ public sealed class LocalLeaveProofStorage : ILeaveProofStorage
 
     private readonly string _rootPath;
 
-    public LocalLeaveProofStorage()
+    public LocalLeaveProofStorage(IConfiguration? configuration = null)
     {
-        _rootPath = Path.Combine(Directory.GetCurrentDirectory(), "App_Data", "leave-proofs");
+        var configuredRoot = configuration?["Storage:RootPath"];
+        _rootPath = !string.IsNullOrWhiteSpace(configuredRoot)
+            ? Path.GetFullPath(configuredRoot.Trim())
+            : Path.Combine(Directory.GetCurrentDirectory(), "App_Data", "leave-proofs");
         Directory.CreateDirectory(_rootPath);
     }
 
