@@ -27,3 +27,5 @@ public record UpdateHrUserStatusRequest(bool IsActive);
 public record UpdateHrUserRoleRequest(string Role);
 
 public record UpdateHrStaffEmailRequest(string NewEmail);
+
+public record UpdateHrStaffPasswordRequest(string NewPassword);

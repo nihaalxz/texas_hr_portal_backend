@@ -135,6 +135,50 @@ public sealed class InternalStaffController : ControllerBase
 
         user.IsActive = request.IsActive;
         user.UpdatedAt = DateTime.UtcNow;
+        if (!request.IsActive)
+        {
+            var activeTokens = await _db.RefreshTokens
+                .Where(r => r.UserId == user.Id && !r.RevokedAt.HasValue)
+                .ToListAsync(ct);
+            var revokedAt = DateTime.UtcNow;
+            foreach (var token in activeTokens)
+            {
+                token.RevokedAt = revokedAt;
+            }
+        }
+        await _db.SaveChangesAsync(ct);
+
+        return Ok(ToDto(user));
+    }
+
+    [HttpPut("staff/{id:long}/password")]
+    public async Task<ActionResult<InternalHrStaffResponse>> ResetPassword(
+        [FromRoute] long id,
+        [FromBody] UpdateHrStaffPasswordRequest request,
+        CancellationToken ct = default)
+    {
+        if (!IsAuthorizedSyncRequest())
+            return Unauthorized(new { Message = "Missing or invalid X-SYNC-KEY." });
+
+        if (string.IsNullOrWhiteSpace(request.NewPassword) || request.NewPassword.Trim().Length < 6)
+            return BadRequest(new { Message = "Password must be at least 6 characters." });
+
+        var user = await _db.Users.FirstOrDefaultAsync(u => u.Id == id, ct);
+        if (user == null)
+            return NotFound(new { Message = $"HR user #{id} not found." });
+
+        var now = DateTime.UtcNow;
+        user.PasswordHash = _passwordHasher.HashPassword(request.NewPassword.Trim());
+        user.UpdatedAt = now;
+
+        var activeTokens = await _db.RefreshTokens
+            .Where(r => r.UserId == user.Id && !r.RevokedAt.HasValue)
+            .ToListAsync(ct);
+        foreach (var token in activeTokens)
+        {
+            token.RevokedAt = now;
+        }
+
         await _db.SaveChangesAsync(ct);
 
         return Ok(ToDto(user));
